@@ -1,0 +1,11 @@
+Linux Environment Verification Report
+
+1. Username and Groups: The active user is "riddhit", associated with the "users" group.
+
+2. Current Shell: The current command-line shell environment is /bin/bash.
+
+3. Current Working Directory: The workspace is located at /home/riddhit.
+
+4. Workspace Contents: The current workspace is empty. The ls -ls command showed no files or directories in the user's home directory.
+
+5. Network Connectivity: The network is active and correctly configured; successfully sent and received 4 packets to google.com with 0% packet loss.
